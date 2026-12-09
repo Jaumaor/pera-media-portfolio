@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>João Henrique · Social Media</title>
+<meta name="claude:search" content="Portfólio de social media com posts, carrosséis, stories e capas de reels criados com IA para diferentes marcas, além de um projeto real de identidade visual de uma marmoraria. Mostra o processo de produção com Claude, Canva, CapCut e Captions, exemplos de respostas a comentários e mensagens e um calendário semanal de conteúdo. Visual vibrante em verde-pera, com o feed simulado em cartões de Instagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,800;125,900&family=Inter:wght@400;500;600;700&family=Cinzel:wght@500;600&family=Montserrat:wght@500;600&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Serif+Display&family=Bree+Serif&family=Alegreya+Sans+SC:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confiante, jovem, de agência — mostra trabalho, fala pouco.
+   IDEA: um feed/quadro de pauta de social media: cada projeto é um perfil com posts, legendas e stories.
+   PICTURE: no topo, três celulares em leque com posts de marcas diferentes.
+   COLOUR and TYPE: verde-pera dominante em campos cheios, tinta oliva-escura, acento rosa; Archivo larga + Inter.
+   LAYOUT: bandas de largura total; cada caso = ficha curta + grade de posts 4:5 + story 9:16. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10140c);--ink:light-dark(#18200f,#eef3df);--mut:light-dark(#5b6450,#a9b399);--pear:#c8dc3a;--pearD:#9fb31c;--olive:#1d2a12;--pink:#ff5c8a;--line:light-dark(#e3e8d6,#2a3320);--card:light-dark(#f5f8ec,#182012)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:112%;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.4vw,48px);font-weight:800}h3{font-size:22px;font-weight:800}
+p{margin:0 0 12px;max-width:62ch}a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:17px;color:var(--mut)}.tag{display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--card);border:1px solid var(--line)}
+.tag.c{background:var(--pink);color:#fff;border-color:transparent}.tag.r{background:var(--pear);color:var(--olive);border-color:transparent}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;font:900 20px Archivo;font-stretch:125%;text-decoration:none}
+.links{display:flex;gap:18px;margin-left:auto;overflow-x:auto;font-size:15px;font-weight:500}.links a{text-decoration:none;white-space:nowrap;padding:6px 0}.links a:hover{color:var(--pearD)}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#topo"><svg width="22" height="26" viewBox="0 0 22 26"><path d="M11 5c-3 0-4 4-5 7-2 1-4 4-4 7 0 4 4 7 9 7s9-3 9-7c0-3-2-6-4-7-1-3-2-7-5-7z" fill="#c8dc3a"/><path d="M11 5c0-2 1-4 3-5" stroke="#5c7a1a" stroke-width="2" fill="none"/></svg>joão henrique</a>
+  <div class="links"><a href="#trabalhos">Trabalhos</a><a href="#processo">Processo</a><a href="#comunidade">Comunidade</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+</div></nav>
+
+<style>
+.hero{background:var(--pear);color:var(--olive)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;min-height:min(640px,82vh)}
+.hero h1{font-size:clamp(40px,6.4vw,76px);font-weight:900;font-stretch:125%;letter-spacing:-.01em}
+.hero .lead{color:#3a4a22;font-size:18px;margin-top:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}.chips span{background:var(--olive);color:var(--pear);font-size:14px;font-weight:600;padding:6px 12px;border-radius:99px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;background:var(--olive);color:#fff;font-weight:700;text-decoration:none;margin-right:10px}.btn.o{background:transparent;color:var(--olive);border:2px solid var(--olive)}
+.fan{position:relative;height:520px}
+.phone{position:absolute;top:50%;left:50%;width:220px;aspect-ratio:9/18.5;border-radius:34px;background:#0e120a;padding:10px;box-shadow:0 30px 60px -20px rgba(20,30,10,.55),inset 0 0 0 2px #2b3420}
+.phone>div{width:100%;height:100%;border-radius:26px;overflow:hidden;position:relative}
+.p1{transform:translate(-118%,-46%) rotate(-9deg)}.p2{transform:translate(-50%,-52%);z-index:2;width:240px}.p3{transform:translate(18%,-46%) rotate(9deg)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.fan{height:430px;order:-1}.phone{width:170px}.p2{width:190px}}
+@media(max-width:600px){.feed{grid-template-columns:minmax(0,1fr)}.fan{height:360px}.phone{width:140px;border-radius:26px;padding:7px}.p2{width:160px}.phone>div{border-radius:20px}}
+</style>
+<header class="band hero" id="topo"><div class="wrap">
+  <div>
+    <h1 class="hl"><span>Conteúdo</span> <span>que posta,</span> <span>engaja</span> <span>e vende.</span></h1>
+    <p class="lead hr" style="--d:.55s">Sou o João Henrique, social media e designer. Produzo posts, carrosséis, stories e reels com IA, do roteiro à legenda, mantendo cada marca com a sua cara.</p>
+    <div class="chips hr" style="--d:.7s"><span>Claude</span><span>Canva</span><span>CapCut</span><span>Captions</span></div>
+    <div class="hr" style="--d:.85s"><a class="btn" href="#trabalhos">Ver trabalhos</a><a class="btn o" href="#contato">Falar comigo</a></div>
+  </div>
+  <div class="fan" aria-hidden="true">
+    <div class="phone p1"><div class="pc" style="justify-content:center;align-items:center;text-align:center;gap:6px;padding:14px">
+      <img src="cardoso.jpg" alt="" style="width:78%;border-radius:50%"><div class="pc-k" style="font-size:12px">saiu do forno</div><div class="pc-h" style="font-size:30px">6h30</div>
+    </div></div>
+    <div class="phone p2"><div class="stone dark" style="display:grid;place-items:center;text-align:center">
+      <div style="padding:14px"><svg viewBox="0 0 80 60" width="70"><use href="#mA" fill="#b8924f"/></svg><div class="ma-h" style="font-size:20px;margin-top:10px">Sua bancada,<br>do jeito certo.</div><div class="ma-s" style="margin-top:10px">Granito · Mármore · Quartzo</div></div>
+    </div></div>
+    <div class="phone p3"><div class="s-ipe" style="display:grid;place-items:center;text-align:center">
+      <div><div class="ip-k">Casa Ipê Café</div><div class="ip-n">07</div><div class="ip-k">dias para abrir</div></div>
+    </div></div>
+  </div>
+</div></header>
+
+<style>
+.mq{background:var(--olive);color:var(--pear);overflow:hidden;white-space:nowrap;padding:16px 0;border-block:1px solid #0003}
+.mq-t{display:inline-flex;gap:34px;padding-right:34px;animation:mq 26s linear infinite;font:900 clamp(20px,2.6vw,30px) Archivo;font-stretch:125%}
+.mq-t span{display:inline-flex;align-items:center;gap:34px}.mq-t span::after{content:"✦";color:var(--pink);font-size:.7em}
+@keyframes mq{to{transform:translateX(-100%)}}
+</style>
+<div class="mq" aria-hidden="true"><div class="mq-t"><span>Posts</span><span>Carrosséis</span><span>Stories</span><span>Reels</span><span>TikTok</span><span>Legendas</span><span>Comunidade</span><span>Calendário</span></div><div class="mq-t"><span>Posts</span><span>Carrosséis</span><span>Stories</span><span>Reels</span><span>TikTok</span><span>Legendas</span><span>Comunidade</span><span>Calendário</span></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="mA" viewBox="0 0 80 60"><path fill-rule="evenodd" d="M0 58 22 2l18 30L58 2l22 56zM26 58l14-24 14 24z"/></symbol>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 -.35"/></filter>
+</defs></svg>
+
+<style>
+/* posts */
+.feed{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,340px));justify-content:start;gap:22px;margin-top:28px;align-items:start}
+.ig{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ig-h{display:flex;white-space:nowrap;overflow:hidden;align-items:center;gap:9px;padding:10px 12px;font-size:14px;font-weight:600}.ig-h i{width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;font:700 12px Inter;font-style:normal}
+.ig-h small{margin-left:auto;white-space:nowrap;font-weight:500;color:var(--mut);font-size:13px}
+.art{aspect-ratio:4/5;position:relative;overflow:hidden;container-type:inline-size}
+.art.st{aspect-ratio:9/16}
+.cap{padding:12px 14px 14px;font-size:14px;line-height:1.5}.cap b{font-weight:700}.cap .ht{color:#3b7bd8}
+:root[data-theme=dark] .cap .ht{color:#7fb0ff}
+.dots{display:flex;gap:4px;justify-content:center;padding-top:8px}.dots span{width:6px;height:6px;border-radius:50%;background:var(--line)}.dots span:first-child{background:#3b7bd8}
+.stone{background:#151515;position:relative;width:100%;height:100%}
+.stone::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.35}
+.stone.green{background:#2c4a3d}.stone.light{background:#ebe7df}.stone.light::before{filter:invert(1);opacity:.12}
+.stone>*{position:relative}
+.ma-h{font-family:Cinzel,serif;font-weight:600;color:#f1ece2;line-height:1.15}.ma-s{font:600 10px Montserrat;letter-spacing:.18em;text-transform:uppercase;color:#c9ad78}
+.light .ma-h{color:#1f2b25}.light .ma-s{color:#2c4a3d}
+.s-padaria{background:#f6e3c4;color:#5a2b10;width:100%;height:100%}.pd-k{font:800 12px Fraunces;text-transform:uppercase;letter-spacing:.06em;color:#b04a1a}.pd-h{font:800 30px/1 Fraunces;color:#5a2b10}.pd-s{font:500 12px Inter;color:#7a4a28;margin-top:6px}
+.pc{width:100%;height:100%;display:flex;flex-direction:column;background:#630f1c;color:#f2c14e}.pc-k{font:700 13px "Alegreya Sans SC",sans-serif;letter-spacing:.08em;color:#f2c14e}.pc-h{font:400 30px/0.98 "Bree Serif",serif;color:#f2c14e}
+.s-ipe{background:#f2c94c;color:#2b1d0e;width:100%;height:100%}.ip-k{font:800 12px Archivo;font-stretch:112%;text-transform:uppercase;letter-spacing:.06em}.ip-n{font:900 84px/0.95 Archivo;font-stretch:125%;color:#b8336a}
+</style>
+
+<style>
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.case{border-top:1px solid var(--line)}
+.case-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;align-items:start}
+.case-h .meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.case-h ul{margin:8px 0 0;padding-left:18px;color:var(--mut)}.case-h li{margin-bottom:4px}
+@media(max-width:760px){.case-h{grid-template-columns:1fr}}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 12px;margin-top:24px}
+.gal figure{margin:0;flex:0 0 min(86%,760px);scroll-snap-align:start}.gal img{width:100%;display:block;border-radius:14px;border:1px solid var(--line);background:#fff}
+.gal figcaption{font-size:14px;color:var(--mut);margin-top:8px}
+.galnav{display:flex;gap:8px}.galnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.galnav button:focus-visible,.btn:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.note{font-size:13px;color:var(--mut);margin-top:16px}
+</style>
+<section class="band" id="trabalhos"><div class="wrap">
+  <div class="sec-h">
+    <div><h2>Trabalhos</h2><p class="lead" style="margin-top:12px">Um projeto real de marca e quatro perfis de social media, cada um com feed, legendas e stories.</p></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="tag r">Projeto real</span><span class="tag c">Projeto conceitual</span></div>
+  </div>
+  <p class="note">Os projetos conceituais usam marcas fictícias e foram feitos para este portfólio, com o mesmo fluxo de IA do dia a dia de social media.</p>
+</div></section>
+
+<!-- CASE 1 Monte Alegre -->
+<section class="band case" id="monte-alegre"><div class="wrap">
+  <div class="case-h rv">
+    <div>
+      <div class="meta"><span class="tag r">Projeto real</span><span class="tag">Identidade visual</span><span class="tag">Marmoraria</span></div>
+      <h3 style="font-size:clamp(26px,3.4vw,36px)">Monte Alegre Mármores e Granitos</h3>
+    </div>
+    <div>
+      <p>Marca completa para uma marmoraria: logo horizontal e vertical, versões em uma cor, avatar para WhatsApp e Instagram, faixa de fachada e cartão de visita. As cores vêm das próprias pedras, o Verde Pérola e o Preto Via Láctea, com detalhes em dourado.</p>
+      <ul><li>Símbolo em "M" que forma uma montanha com o "A" no centro</li><li>Versões pensadas para tela pequena, como foto de perfil e stories</li></ul>
+    </div>
+  </div>
+  <div style="display:flex;justify-content:flex-end;margin-top:20px"><div class="galnav"><button data-g="g1" data-d="-1" aria-label="Anterior">←</button><button data-g="g1" data-d="1" aria-label="Próxima">→</button></div></div>
+  <div class="gal" id="g1" tabindex="0">
+    <figure class="rv"><img src="ma-1.jpg" alt="Logo Monte Alegre nas versões horizontal e vertical" loading="lazy"><figcaption>Logo · horizontal e vertical</figcaption></figure>
+    <figure class="rv"><img src="ma-2.jpg" alt="Versões da marca em verde, preto texturizado, uma cor e avatar" loading="lazy"><figcaption>Versões de cor e avatar para redes</figcaption></figure>
+    <figure class="rv"><img src="ma-3.jpg" alt="Faixa de fachada com contatos e serviços" loading="lazy"><figcaption>Faixa de fachada</figcaption></figure>
+    <figure class="rv"><img src="ma-4.jpg" alt="Cartão de visita frente e verso" loading="lazy"><figcaption>Cartão de visita</figcaption></figure>
+    <figure class="rv"><img src="ma-5.jpg" alt="Logo dourado sobre placa de mármore claro" loading="lazy"><figcaption>Aplicação em placa</figcaption></figure>
+  </div>
+
+  <h3 style="margin-top:36px">A marca no Instagram</h3>
+  <p class="lead" style="margin-top:8px">Como a identidade vira conteúdo: post de produto, carrossel educativo e story de conversão. <span class="tag c">Conceitual</span></p>
+  <div class="feed">
+    <article class="ig rv"><div class="ig-h"><i style="background:#2c4a3d"><svg viewBox="0 0 80 60" width="16"><use href="#mA" fill="#f1ece2"/></svg></i>montealegre.marmores<small>Post</small></div>
+      <div class="art"><div class="stone" style="display:flex;flex-direction:column;justify-content:space-between;padding:9cqw">
+        <svg viewBox="0 0 80 60" style="width:16cqw"><use href="#mA" fill="#b8924f"/></svg>
+        <div><div class="ma-h" style="font-size:11cqw">Sua bancada,<br>do jeito certo.</div><div style="height:1px;width:30cqw;background:#b8924f;margin:5cqw 0"></div><div class="ma-s" style="font-size:3.4cqw">Pias · bancadas · escadas · soleiras</div></div>
+      </div></div>
+      <div class="cap"><b>montealegre.marmores</b> Medida certa, acabamento impecável e pedra escolhida com você. Do orçamento à instalação, a gente cuida de tudo. 🪨<br>📲 Orçamento sem compromisso pelo WhatsApp.<br><span class="ht">#marmoraria #granito #bancadadecozinha</span></div></article>
+
+    <article class="ig rv"><div class="ig-h"><i style="background:#2c4a3d"><svg viewBox="0 0 80 60" width="16"><use href="#mA" fill="#f1ece2"/></svg></i>montealegre.marmores<small>Carrossel 1/4</small></div>
+      <div class="art"><div class="stone light" style="display:flex;flex-direction:column;padding:9cqw;gap:5cqw">
+        <div class="ma-s" style="font-size:3.4cqw">Guia rápido</div>
+        <div class="ma-h" style="font-size:9.5cqw">3 pedras que ficam lindas na cozinha</div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3cqw;margin-top:auto">
+          <div><div class="stone" style="height:22cqw;border-radius:2cqw"></div><div class="ma-s" style="font-size:2.6cqw;margin-top:2cqw;color:#2c4a3d">Via Láctea</div></div>
+          <div><div class="stone green" style="height:22cqw;border-radius:2cqw"></div><div class="ma-s" style="font-size:2.6cqw;margin-top:2cqw;color:#2c4a3d">Verde Pérola</div></div>
+          <div><div class="stone light" style="height:22cqw;border-radius:2cqw;background:#f7f5f0;box-shadow:inset 0 0 0 1px #0001"></div><div class="ma-s" style="font-size:2.6cqw;margin-top:2cqw;color:#2c4a3d">Branco Siena</div></div>
+        </div>
+        <div style="font:600 3cqw Montserrat;color:#2c4a3d;text-align:right">arraste →</div>
+      </div></div>
+      <div class="dots"><span></span><span></span><span></span><span></span></div>
+      <div class="cap"><b>montealegre.marmores</b> Na dúvida entre uma pedra e outra? Salva esse post pra levar na hora do orçamento. Qual dessas combina com a sua casa? Conta aqui 👇<br><span class="ht">#decoração #cozinhaplanejada</span></div></article>
+
+    <article class="ig rv"><div class="ig-h"><i style="background:#2c4a3d"><svg viewBox="0 0 80 60" width="16"><use href="#mA" fill="#f1ece2"/></svg></i>montealegre.marmores<small>Story</small></div>
+      <div class="art st"><div class="stone green" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:10cqw;gap:6cqw">
+        <svg viewBox="0 0 80 60" style="width:20cqw"><use href="#mA" fill="#b8924f"/></svg>
+        <div class="ma-h" style="font-size:10cqw">Orçamento<br>sem custo</div>
+        <div class="ma-s" style="font-size:3.6cqw;color:#e6d3ad">Mande a medida e uma foto do espaço</div>
+        <div style="background:#f1ece2;color:#2c4a3d;font:600 4.2cqw Montserrat;padding:4cqw 7cqw;border-radius:99px;margin-top:4cqw">Chamar no WhatsApp</div>
+      </div></div></article>
+  </div>
+</div></section>
+
+<!-- CASE 2 Panificadora Cardoso -->
+<style>.art .pc{padding:8cqw}
+.art .pc-k{font:700 4cqw "Alegreya Sans SC",sans-serif;letter-spacing:.08em;color:#f2c14e}.art .pc-h{font:400 14cqw/0.98 "Bree Serif",serif;color:#f2c14e}
+.pc-s{font:500 3.6cqw Inter;color:#f6dfa6}.pc-av{background:#630f1c;overflow:hidden}.pc-av img{width:100%;height:100%;object-fit:cover}
+.ribbon{background:#f2c14e;color:#630f1c;font:400 6.4cqw "Bree Serif",serif;padding:2cqw 6cqw;border-radius:1.5cqw;display:inline-block}</style>
+<section class="band case" id="panificadora-cardoso"><div class="wrap">
+  <div class="case-h rv">
+    <div><div class="meta"><span class="tag c">Projeto conceitual</span><span class="tag">Alimentação</span><span class="tag">Reels</span></div>
+      <h3 style="font-size:clamp(26px,3.4vw,36px)">Panificadora Cardoso</h3></div>
+    <div><p>Panificadora de bairro que precisa estar na cabeça do cliente todo dia. O feed segue a marca, com vinho, dourado e o padeiro mascote. A estratégia é usar horários fixos ("saiu do forno"), combos da semana e bastidores em vídeo curto, com legenda automática feita no Captions.</p>
+      <ul><li>Tom de voz próximo, tradicional e com cheiro de café</li><li>Reels de bastidores para TikTok e Instagram</li></ul></div>
+  </div>
+  <div class="feed">
+    <article class="ig rv"><div class="ig-h"><i class="pc-av"><img src="cardoso.jpg" alt=""></i>panificadoracardoso<small>Post</small></div>
+      <div class="art"><div class="pc" style="justify-content:space-between;align-items:center;text-align:center;background:radial-gradient(circle at 50% 42%,#8a1a2a,#630f1c 62%)">
+        <div class="pc-k">Saiu do forno</div>
+        <svg viewBox="0 0 140 80" style="width:80%"><ellipse cx="70" cy="70" rx="60" ry="7" fill="#00000040"/><g transform="rotate(-8 70 40)"><path d="M14 46c0-20 26-32 56-32s56 12 56 32-26 20-56 20-56 0-56-20z" fill="#f2c14e"/><path d="M40 26l14 30M66 20l12 36M92 24l8 30" stroke="#630f1c" stroke-width="4.5" stroke-linecap="round"/></g></svg>
+        <div><div class="pc-h" style="font-size:17cqw">6h30</div><div class="ribbon" style="margin-top:3cqw">pão quentinho todo dia</div></div>
+      </div></div>
+      <div class="cap"><b>panificadoracardoso</b> Despertador oficial do bairro: o cheirinho de pão saindo às 6h30 ☕🥖 Marca aqui quem chega primeiro!<br><span class="ht">#panificadora #cafedamanha #pãofrancês</span></div></article>
+
+    <article class="ig rv"><div class="ig-h"><i class="pc-av"><img src="cardoso.jpg" alt=""></i>panificadoracardoso<small>Post</small></div>
+      <div class="art"><div class="pc" style="background:#d71f26;justify-content:space-between">
+        <div style="display:flex;justify-content:space-between;align-items:center"><div class="pc-k" style="color:#ffd65a">Combo da semana</div><img src="cardoso.jpg" alt="" style="width:16cqw;border-radius:50%;border:.8cqw solid #ffd65a"></div>
+        <div class="pc-h" style="color:#ffd65a;font-size:13.5cqw">Café +<br>pão na chapa</div>
+        <div style="display:flex;align-items:end;justify-content:space-between">
+          <svg viewBox="0 0 60 60" style="width:28cqw"><path d="M8 20h36v20a14 14 0 0 1-14 14h-8A14 14 0 0 1 8 40z" fill="#fff4d6"/><path d="M44 26h4a7 7 0 0 1 0 14h-4" fill="none" stroke="#fff4d6" stroke-width="4"/><path d="M20 6c-3 4 3 6 0 10M30 4c-3 4 3 6 0 10" stroke="#ffd65a" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+          <div style="background:#630f1c;color:#ffd65a;border-radius:50%;width:33cqw;height:33cqw;display:grid;place-items:center;text-align:center;font:400 10cqw/1 'Bree Serif';transform:rotate(-8deg);border:1cqw dashed #ffd65a">R$ 9<small style="font:600 3cqw Inter;display:block;margin-top:1cqw">até 10h</small></div>
+        </div>
+      </div></div>
+      <div class="cap"><b>panificadoracardoso</b> Segunda a sexta, até as 10h: café coado + pão na chapa por R$ 9. É só chegar e pedir o combo 😋<br><span class="ht">#combo #cafédamanhã</span></div></article>
+
+    <article class="ig rv"><div class="ig-h"><i class="pc-av"><img src="cardoso.jpg" alt=""></i>panificadoracardoso<small>Capa de reels</small></div>
+      <div class="art st"><div style="width:100%;height:100%;background:linear-gradient(180deg,#2a060c,#630f1c 55%,#b8452a);display:flex;flex-direction:column;justify-content:space-between;padding:8cqw;color:#fff">
+        <div style="display:flex;justify-content:space-between;font:600 3.6cqw Inter"><span>▶ Reels</span><span>0:28</span></div>
+        <div style="text-align:center"><img src="cardoso.jpg" alt="" style="width:46cqw;border-radius:50%;box-shadow:0 0 0 1cqw #f2c14e"><div class="pc-k" style="margin-top:5cqw">Bastidores</div><div class="pc-h" style="font-size:12cqw">4h da manhã na Cardoso</div></div>
+        <div style="text-align:center"><span style="background:#ffe14d;color:#111;font:800 5.6cqw/1.3 Archivo;padding:1cqw 3cqw">enquanto você DORME,</span><br><span style="font:800 5.6cqw/1.6 Archivo;color:#fff;text-shadow:0 2px 6px #000">a massa já tá crescendo</span></div>
+      </div></div></article>
+  </div>
+</div></section>
+
+<!-- CASE 3 Aura -->
+<style>.au{background:#f3e7e4;color:#4a2a33;width:100%;height:100%;padding:8cqw;display:flex;flex-direction:column}.au-h{font:400 11cqw/1 "DM Serif Display";color:#4a2a33}.au-k{font:600 3.4cqw Inter;letter-spacing:.08em;text-transform:uppercase;color:#a0566a}</style>
+<section class="band case" id="aura"><div class="wrap">
+  <div class="case-h rv">
+    <div><div class="meta"><span class="tag c">Projeto conceitual</span><span class="tag">Estética</span><span class="tag">Carrossel</span></div>
+      <h3 style="font-size:clamp(26px,3.4vw,36px)">Aura Estética</h3></div>
+    <div><p>Clínica de estética que vende confiança. O conteúdo é educativo, em carrosséis do tipo "mito ou verdade" que geram salvamentos e compartilhamentos, com chamada para agendar.</p>
+      <ul><li>Paleta suave e tipografia elegante</li><li>Formato pensado para salvar e mandar pra amiga</li></ul></div>
+  </div>
+  <div class="feed">
+    <article class="ig rv"><div class="ig-h"><i style="background:#a0566a;color:#fff">A</i>aura.estetica<small>Carrossel 1/5</small></div>
+      <div class="art"><div class="au" style="justify-content:space-between">
+        <div class="au-k">Mito ou verdade?</div>
+        <div class="au-h">5 coisas que te contaram sobre limpeza de pele</div>
+        <svg viewBox="0 0 100 40" style="width:40cqw"><circle cx="20" cy="20" r="18" fill="#e9c9c6"/><circle cx="50" cy="20" r="18" fill="#d9a6aa"/><circle cx="80" cy="20" r="18" fill="#a0566a"/></svg>
+      </div></div>
+      <div class="dots"><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="cap"><b>aura.estetica</b> Salva esse carrossel e manda pra amiga que acredita no número 3 😅<br><span class="ht">#limpezadepele #skincare #estetica</span></div></article>
+
+    <article class="ig rv"><div class="ig-h"><i style="background:#a0566a;color:#fff">A</i>aura.estetica<small>Carrossel 2/5</small></div>
+      <div class="art"><div class="au" style="gap:5cqw">
+        <div style="display:flex;justify-content:space-between;align-items:center"><div class="au-k">Mito 01</div><div style="font:700 3.4cqw Inter;background:#a0566a;color:#fff;padding:1.5cqw 3.5cqw;border-radius:99px">MITO</div></div>
+        <div class="au-h" style="font-size:9.5cqw">"Pele oleosa não precisa de hidratante."</div>
+        <div style="height:1px;background:#a0566a55"></div>
+        <p style="font:500 4.2cqw/1.45 Inter;margin:0;max-width:none">Sem hidratação, a pele pode produzir ainda mais óleo para se proteger. O segredo é escolher uma textura leve, em gel.</p>
+        <div class="au-k" style="margin-top:auto;text-align:right">arraste →</div>
+      </div></div>
+      <div class="dots"><span style="background:var(--line)"></span><span style="background:#3b7bd8"></span><span></span><span></span><span></span></div></article>
+
+    <article class="ig rv"><div class="ig-h"><i style="background:#a0566a;color:#fff">A</i>aura.estetica<small>Story</small></div>
+      <div class="art st"><div class="au" style="justify-content:center;align-items:center;text-align:center;gap:6cqw;background:#4a2a33;color:#f3e7e4">
+        <div class="au-k" style="color:#e9c9c6">Agenda de dezembro</div>
+        <div class="au-h" style="color:#f3e7e4">Pele pronta pras festas ✨</div>
+        <div style="background:#f3e7e4;border-radius:4cqw;padding:5cqw;width:100%;color:#4a2a33">
+          <div style="font:600 3.6cqw Inter;margin-bottom:3cqw">Você já fez limpeza de pele este ano?</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:2cqw;font:700 4cqw Inter"><span style="background:#e9c9c6;padding:3cqw;border-radius:2cqw">Sim</span><span style="background:#e9c9c6;padding:3cqw;border-radius:2cqw">Ainda não</span></div>
+        </div>
+        <div style="font:600 3.4cqw Inter;color:#e9c9c6">enquete no story para gerar conversa</div>
+      </div></div></article>
+  </div>
+</div></section>
+
+<!-- CASE 4 Casa Ipê -->
+<section class="band case" id="casa-ipe"><div class="wrap">
+  <div class="case-h rv">
+    <div><div class="meta"><span class="tag c">Projeto conceitual</span><span class="tag">Pré-lançamento</span><span class="tag">Campanha</span></div>
+      <h3 style="font-size:clamp(26px,3.4vw,36px)">Casa Ipê Café · Em breve</h3></div>
+    <div><p>Campanha para um negócio que ainda vai abrir: criar expectativa antes do dia da inauguração, juntar seguidores e já ter público esperando na porta. Inclui teaser, contagem regressiva em stories e post de lista de espera.</p>
+      <ul><li>Sequência de 3 semanas até a abertura</li><li>Respostas prontas para "quando abre?" nos comentários</li></ul></div>
+  </div>
+  <div class="feed">
+    <article class="ig rv"><div class="ig-h"><i style="background:#b8336a;color:#f2c94c">ip</i>casaipe.cafe<small>Teaser</small></div>
+      <div class="art"><div class="s-ipe" style="display:flex;flex-direction:column;justify-content:space-between;padding:8cqw">
+        <div class="ip-k" style="font-size:3.6cqw">Teaser · semana 1</div>
+        <svg viewBox="0 0 100 100" style="width:60cqw;align-self:center"><g fill="#b8336a"><circle cx="50" cy="30" r="14"/><circle cx="30" cy="48" r="14"/><circle cx="70" cy="48" r="14"/><circle cx="40" cy="68" r="14"/><circle cx="60" cy="68" r="14"/></g><circle cx="50" cy="52" r="8" fill="#f2c94c"/><path d="M50 82v16" stroke="#2b1d0e" stroke-width="4"/></svg>
+        <div style="font:900 9cqw/1 Archivo;font-stretch:125%">Tem coisa florescendo por aqui.</div>
+      </div></div>
+      <div class="cap"><b>casaipe.cafe</b> Um café novo, com cheiro de ipê e de pão de queijo saindo. Ativa o sininho 🔔 que a gente conta tudo em breve.<br><span class="ht">#embreve #cafeteria #inauguração</span></div></article>
+
+    <article class="ig rv"><div class="ig-h"><i style="background:#b8336a;color:#f2c94c">ip</i>casaipe.cafe<small>Story</small></div>
+      <div class="art st"><div class="s-ipe" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:8cqw;gap:4cqw">
+        <div class="ip-k" style="font-size:4cqw">Faltam</div>
+        <div class="ip-n" style="font-size:44cqw">07</div>
+        <div class="ip-k" style="font-size:4cqw">dias para abrir</div>
+        <div style="background:#2b1d0e;color:#f2c94c;border-radius:4cqw;padding:5cqw;width:100%;margin-top:4cqw">
+          <div style="font:600 3.4cqw Inter">Contagem regressiva</div>
+          <div style="font:900 9cqw Archivo;font-stretch:125%;letter-spacing:.04em" id="cd">06:23:14</div>
+          <div style="font:600 3.4cqw Inter">🔔 Me lembrar</div>
+        </div>
+      </div></div></article>
+
+    <article class="ig rv"><div class="ig-h"><i style="background:#b8336a;color:#f2c94c">ip</i>casaipe.cafe<small>Post</small></div>
+      <div class="art"><div style="background:#b8336a;color:#fff;width:100%;height:100%;padding:8cqw;display:flex;flex-direction:column;justify-content:space-between">
+        <div class="ip-k" style="font-size:3.6cqw;color:#f2c94c">Lista VIP</div>
+        <div style="font:900 11cqw/1 Archivo;font-stretch:125%">Os 50 primeiros ganham o café da casa.</div>
+        <div style="display:flex;align-items:center;gap:3cqw;font:600 4cqw Inter"><span style="background:#f2c94c;color:#2b1d0e;padding:3cqw 5cqw;border-radius:99px">Link na bio</span>para entrar na lista</div>
+      </div></div>
+      <div class="cap"><b>casaipe.cafe</b> Quer estrear com a gente? Entra na lista VIP pelo link da bio. Os 50 primeiros ganham o café da casa no dia da abertura ☕💛</div></article>
+  </div>
+</div></section>
+
+<style>
+.proc{background:var(--olive);color:#eef3df}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px;counter-reset:s}
+.step{background:#26361a;border-radius:16px;padding:20px;position:relative}
+.step .n{width:40px;height:40px;border-radius:50%;background:var(--pear);color:var(--olive);display:grid;place-items:center;font:900 18px Archivo;margin-bottom:14px}
+.step h4{margin:0 0 6px;font:800 18px Archivo;font-stretch:112%}.step p{font-size:15px;color:#c9d3b4;margin:0}
+.step .t{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:var(--pear)}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.steps{grid-template-columns:1fr}}
+.proc .lead{color:#c9d3b4}
+</style>
+<section class="band proc" id="processo"><div class="wrap">
+  <h2>Como eu produzo, com IA do começo ao fim</h2>
+  <p class="lead" style="margin-top:12px">Um fluxo rápido e repetível. Isso permite manter várias redes em dia sem perder a identidade da marca.</p>
+  <div class="steps">
+    <div class="step rv"><div class="n">1</div><h4>Pauta e roteiro</h4><p>Ideias da semana, roteiros de reels, textos dos carrosséis e legendas no tom de voz da marca.</p><span class="t">Claude</span></div>
+    <div class="step rv"><div class="n">2</div><h4>Design das peças</h4><p>Claude conectado ao Canva gera posts, carrosséis e stories a partir dos modelos da marca. Depois eu faço os ajustes finos.</p><span class="t">Claude + Canva</span></div>
+    <div class="step rv"><div class="n">3</div><h4>Vídeo</h4><p>Edição com modelos prontos e recursos de IA, cortes no ritmo da trend e capa padronizada.</p><span class="t">CapCut</span></div>
+    <div class="step rv"><div class="n">4</div><h4>Legenda no vídeo</h4><p>Legendas automáticas no estilo dos reels e do TikTok, além de edição rápida direto no app.</p><span class="t">Captions</span></div>
+    <div class="step rv"><div class="n">5</div><h4>Postar e interagir</h4><p>Publicação no Instagram, TikTok, Facebook e X. Depois, respostas a comentários e direcionamento das mensagens.</p><span class="t">Todas as redes</span></div>
+  </div>
+</div></section>
+
+<style>
+.com .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start}
+@media(max-width:860px){.com .wrap{grid-template-columns:1fr}}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.msg{max-width:85%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.45}
+.msg.u{background:light-dark(#e9ecef,#2a3122);align-self:flex-start;border-bottom-left-radius:6px}
+.msg.b{background:var(--pear);color:var(--olive);align-self:flex-end;border-bottom-right-radius:6px}
+.msg small{display:block;font-size:13px;font-weight:600;opacity:.7;margin-bottom:2px}
+.lbl{font-size:13px;font-weight:700;color:var(--mut);margin-top:6px}
+</style>
+<section class="band com" id="comunidade"><div class="wrap">
+  <div>
+    <h2>Comunidade: quem comenta, recebe resposta</h2>
+    <p class="lead" style="margin-top:12px">Social media também é conversa. Eu respondo comentários e mensagens no tom da marca, levo cada pessoa para o lugar certo e deixo o perfil sempre ativo.</p>
+    <ul style="color:var(--mut);padding-left:18px"><li>Respostas rápidas e com carinho nos comentários</li><li>Mensagens direcionadas: trabalhe conosco, orçamento, horários</li><li>Curtidas e interação diária para o alcance não cair</li><li>E-mails e solicitações repassados para a pessoa responsável</li></ul>
+    <p class="note">Exemplos de respostas para as marcas conceituais acima.</p>
+  </div>
+  <div class="chat">
+    <div class="lbl">Comentário · casaipe.cafe</div>
+    <div class="rv msg u"><small>@marina.lima</small>Aaah quando abre??? 😍</div>
+    <div class="rv msg b"><small>casaipe.cafe</small>Obrigado pelo carinho, Marina! 💛 Vamos abrir em breve. Ativa o sininho que a data sai primeiro por aqui!</div>
+    <div class="lbl">Direct · casaipe.cafe</div>
+    <div class="rv msg u"><small>@pedro.santos</small>Oi! Como faço pra trabalhar com vocês?</div>
+    <div class="rv msg b"><small>casaipe.cafe</small>Oi, Pedro! Que bom que você quer fazer parte 😊 É só preencher o formulário do link "Trabalhe conosco". Nosso time entra em contato!</div>
+    <div class="lbl">Comentário · montealegre.marmores</div>
+    <div class="rv msg u"><small>@carla.reis</small>Fazem bancada de banheiro também?</div>
+    <div class="rv msg b"><small>montealegre.marmores</small>Fazemos sim, Carla! Chama a gente no WhatsApp com a medida e uma foto do espaço que o orçamento é sem custo 🪨</div>
+  </div>
+</div></section>
+
+<style>
+.cal{width:100%;border-collapse:collapse;margin-top:26px;font-size:15px}
+.cal th,.cal td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.cal th{font-size:13px;color:var(--mut);font-weight:700}
+.cal td:first-child{font-weight:800;font-family:Archivo;white-space:nowrap}
+.fmt{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--pear);color:var(--olive)}
+.fmt.v{background:var(--pink);color:#fff}.fmt.s{background:var(--olive);color:var(--pear)}
+:root[data-theme=dark] .fmt.s{background:#2f4220}
+</style>
+<section class="band" id="calendario" style="background:var(--card)"><div class="wrap">
+  <h2>Uma semana de conteúdo</h2>
+  <p class="lead" style="margin-top:12px">Exemplo de planejamento para a Panificadora Cardoso: formatos variados, um objetivo por dia e stories sempre ativos.</p>
+  <div class="scroll"><table class="cal stack">
+    <thead><tr><th>Dia</th><th>Formato</th><th>Conteúdo</th><th>Objetivo</th><th>Redes</th></tr></thead>
+    <tbody>
+      <tr><td>Segunda</td><td><span class="fmt">Post</span></td><td>Combo da semana</td><td>Venda</td><td>Instagram, Facebook</td></tr>
+      <tr><td>Terça</td><td><span class="fmt v">Reels</span></td><td>Bastidores: 4h da manhã</td><td>Alcance</td><td>Instagram, TikTok</td></tr>
+      <tr><td>Quarta</td><td><span class="fmt s">Stories</span></td><td>Enquete: doce ou salgado?</td><td>Interação</td><td>Instagram</td></tr>
+      <tr><td>Quinta</td><td><span class="fmt">Carrossel</span></td><td>Como guardar o pão por mais tempo</td><td>Salvamentos</td><td>Instagram, Facebook</td></tr>
+      <tr><td>Sexta</td><td><span class="fmt v">Reels</span></td><td>Trend com a equipe</td><td>Alcance</td><td>Instagram, TikTok</td></tr>
+      <tr><td>Sábado</td><td><span class="fmt">Post</span></td><td>Encomendas de bolo para o fim de semana</td><td>Venda</td><td>Instagram, Facebook, X</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}.ph{max-width:380px}}
+.ph{position:relative;margin:10px 10px 30px 0}
+.ph::before{content:"";position:absolute;inset:18px -18px -18px 18px;background:var(--pear);border-radius:28px}
+.ph img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;box-shadow:0 24px 50px -24px rgba(20,30,10,.6)}
+.stk{position:absolute;right:-26px;bottom:-26px;width:120px;height:120px;z-index:2}
+.stk .ring{width:100%;height:100%;animation:spin 14s linear infinite}
+.stk .core{position:absolute;inset:30px;border-radius:50%;background:var(--olive);display:grid;place-items:center;box-shadow:0 6px 16px -6px #000a}
+@keyframes spin{to{transform:rotate(360deg)}}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+@media(max-width:560px){.skills{grid-template-columns:1fr}.stk{width:96px;height:96px;right:-14px}.stk .core{inset:24px}}
+.sk{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid var(--line);border-radius:14px;transition:transform .3s,border-color .3s,background .3s}
+.sk:hover{transform:translateY(-4px);border-color:var(--pear);background:var(--card)}
+.sk b{display:block;font-family:Archivo;font-size:17px}.sk span{font-size:15px;color:var(--mut)}
+.sk i{flex:none;width:40px;height:40px;border-radius:12px;background:var(--pear);display:grid;place-items:center;font-style:normal;font:900 15px Archivo;color:var(--olive)}
+</style>
+<section class="band about" id="sobre"><div class="wrap">
+  <figure class="ph rv rv-l" style="margin-inline:0">
+    <img src="joao.jpg" alt="Foto de João Henrique">
+    <div class="stk" aria-hidden="true">
+      <svg class="ring" viewBox="0 0 120 120"><defs><path id="cr" d="M60 60m-48 0a48 48 0 1 1 96 0a48 48 0 1 1-96 0"/></defs><circle cx="60" cy="60" r="58" fill="#ff5c8a"/><text font-family="Archivo,sans-serif" font-weight="800" font-size="12" letter-spacing="2.4" fill="#fff"><textPath href="#cr">SOCIAL MEDIA · DESIGN · IA · CONTEÚDO ·</textPath></text></svg>
+      <div class="core"><svg width="26" height="30" viewBox="0 0 22 26"><path d="M11 5c-3 0-4 4-5 7-2 1-4 4-4 7 0 4 4 7 9 7s9-3 9-7c0-3-2-6-4-7-1-3-2-7-5-7z" fill="#c8dc3a"/><path d="M11 5c0-2 1-4 3-5" stroke="#c8dc3a" stroke-width="2" fill="none"/></svg></div>
+    </div>
+  </figure>
+  <div>
+    <h2 class="rv">Sobre mim</h2>
+    <p class="lead rv" style="margin-top:14px">Sou de Vitória da Conquista (BA) e me formei em Sistemas de Informação. Comecei como designer gráfico, criando identidades visuais e peças para comércios locais. Hoje junto o olhar de design com a produção de conteúdo com IA.</p>
+    <p class="rv">Sei o que deixa uma marca reconhecível: cor, tipografia e consistência. Também sei usar IA para produzir em volume sem perder esse cuidado. Como venho da tecnologia, aprendo rápido ferramentas novas e entendo de métricas e automação.</p>
+    <div class="skills">
+      <div class="sk rv"><i>01</i><div><b>Design e identidade visual</b><span>Marcas, peças para redes, faixas e materiais impressos</span></div></div>
+      <div class="sk rv"><i>02</i><div><b>Conteúdo com IA</b><span>Claude para roteiros, legendas e criação no Canva</span></div></div>
+      <div class="sk rv"><i>03</i><div><b>Vídeo curto</b><span>Reels e TikTok com CapCut e Captions</span></div></div>
+      <div class="sk rv"><i>04</i><div><b>Tecnologia e web</b><span>Graduação em Sistemas de Informação e criação de sites para clientes</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.ct{background:var(--pear);color:var(--olive);text-align:center}
+.ct h2{font-size:clamp(34px,5.6vw,64px);font-weight:900;font-stretch:125%}
+.ct .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.ct small{display:block;margin-top:14px;font-size:15px}
+footer{padding:20px;text-align:center;font-size:13px;color:var(--mut)}
+</style>
+<section class="band ct" id="contato"><div class="wrap">
+  <h2>Bora colocar sua marca no feed?</h2>
+  <div class="row"><a class="btn" href="https://www.instagram.com/pera.media_marketing/">Instagram @pera.media_marketing</a></div>
+  <small>instagram.com/pera.media_marketing</small>
+</div></section>
+<footer>João Henrique · Social media e design · Vitória da Conquista, BA</footer>
+
+<script>
+{
+  for (const b of document.querySelectorAll('.galnav button')) {
+    b.addEventListener('click', () => {
+      const g = document.getElementById(b.dataset.g), f = g.querySelector('figure');
+      g.scrollBy({ left: (+b.dataset.d) * (f.offsetWidth + 16), behavior: 'smooth' });
+    });
+  }
+  const g1 = document.getElementById('g1');
+  g1.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); g1.scrollBy({ left: (e.key === 'ArrowRight' ? 1 : -1) * g1.querySelector('figure').offsetWidth, behavior: 'smooth' }); }
+  });
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<style>@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600;color:var(--mut);font-family:Inter}.stack td:empty{display:none}}</style>
+<style>
+/* entrada do hero */
+.hl span{display:inline-block;animation:up .8s cubic-bezier(.2,.8,.2,1) both}
+.hl span:nth-child(2){animation-delay:.12s}.hl span:nth-child(3){animation-delay:.24s}.hl span:nth-child(4){animation-delay:.36s}
+.hr{animation:up .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d)}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+.phone{animation:deal 1s cubic-bezier(.2,.8,.2,1) both}
+.p1{--r:-9deg;--x:-118%;--y:-46%;animation-delay:.25s}.p2{--r:0deg;--x:-50%;--y:-52%;animation-delay:.1s}.p3{--r:9deg;--x:18%;--y:-46%;animation-delay:.4s}
+@keyframes deal{from{opacity:0;transform:translate(-50%,10%) rotate(0) scale(.85)}}
+.phone>div{animation:bob 6s ease-in-out infinite}.p1>div{animation-delay:-2s}.p3>div{animation-delay:-4s}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.fan{transition:transform .2s ease-out}
+/* revelar ao rolar */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--sd,0s)}
+.js .rv.rv-l{transform:translateX(-40px) rotate(-3deg)}
+.js .rv.msg.u{transform:translateY(16px) scale(.94);transform-origin:left bottom}.js .rv.msg.b{transform:translateY(16px) scale(.94);transform-origin:right bottom}
+.js .rv.in{opacity:1;transform:none}
+/* cartões */
+.ig{transition:transform .6s cubic-bezier(.2,.8,.2,1) var(--sd,0s),box-shadow .35s,opacity .7s ease var(--sd,0s)}
+.ig:hover{transform:translateY(-8px) rotate(-.6deg)!important;box-shadow:0 26px 50px -26px rgba(20,30,10,.55)}
+.ig .art>div{transition:transform .6s cubic-bezier(.2,.8,.2,1)}.ig:hover .art>div{transform:scale(1.04)}
+.like{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;z-index:3}
+.like svg{width:28%;opacity:0;transform:scale(.3)}.like.go svg{animation:heart .9s ease both}
+@keyframes heart{30%{opacity:1;transform:scale(1.15)}60%{transform:scale(.95)}100%{opacity:0;transform:scale(1.2) translateY(-20px)}}
+/* passos */
+.step{transition:transform .5s cubic-bezier(.2,.8,.2,1) var(--sd,0s),opacity .7s ease var(--sd,0s)}.step:hover{transform:translateY(-6px)!important}
+.step .n{transition:transform .5s}.step:hover .n{transform:rotate(360deg) scale(1.1)}
+.btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 20px -10px #0008}
+.typing{align-self:flex-end;display:none;gap:4px;padding:12px 14px;background:var(--pear);border-radius:18px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--olive);animation:dot 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{transform:translateY(-4px);opacity:.4}}
+.prog{position:fixed;top:0;left:0;height:3px;background:var(--pink);z-index:20;width:0}
+</style>
+<div class="prog" id="prog"></div>
+<script>
+{
+  const root = document.documentElement;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce && 'IntersectionObserver' in window) {
+    root.classList.add('js');
+    // escalonar irmãos
+    for (const grp of document.querySelectorAll('.feed,.steps,.skills,.chat,.gal')) {
+      [...grp.querySelectorAll(':scope > .rv')].forEach((el, i) => el.style.setProperty('--sd', (i * 0.12) + 's'));
+    }
+    const io = new IntersectionObserver(es => {
+      for (const e of es) if (e.isIntersecting) { const el = e.target; el.classList.add('in'); io.unobserve(el); setTimeout(() => el.style.setProperty('--sd', '0s'), 1600); }
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    for (const el of document.querySelectorAll('.rv')) io.observe(el);
+    setTimeout(() => { for (const el of document.querySelectorAll('.rv')) if (el.getBoundingClientRect().top < innerHeight) el.classList.add('in'); }, 2500);
+
+    // parallax dos celulares
+    const fan = document.querySelector('.fan'), hero = document.querySelector('.hero');
+    hero.addEventListener('pointermove', e => {
+      const r = hero.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      fan.style.transform = `perspective(900px) rotateY(${x * 10}deg) rotateX(${-y * 8}deg)`;
+    });
+    hero.addEventListener('pointerleave', () => { fan.style.transform = ''; });
+  }
+
+  // curtir com duplo clique
+  const heart = '<svg viewBox="0 0 24 24"><path fill="#fff" stroke="#ff5c8a" stroke-width="1" d="M12 21s-8-5.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.5-8 11-8 11z"/></svg>';
+  for (const art of document.querySelectorAll('.ig .art')) {
+    const l = document.createElement('div'); l.className = 'like'; l.innerHTML = heart; art.appendChild(l);
+    art.addEventListener('dblclick', () => { l.classList.remove('go'); void l.offsetWidth; l.classList.add('go'); });
+  }
+
+  // contagem regressiva viva
+  const cd = document.getElementById('cd');
+  let t = 6 * 3600 + 23 * 60 + 14;
+  setInterval(() => { t = t > 0 ? t - 1 : 6 * 3600 + 23 * 60 + 14; const p = n => String(n).padStart(2, '0'); cd.textContent = `${p(Math.floor(t / 3600))}:${p(Math.floor(t % 3600 / 60))}:${p(t % 60)}`; }, 1000);
+
+  // barra de progresso de leitura
+  const pr = document.getElementById('prog');
+  const upd = () => { const h = root.scrollHeight - innerHeight; pr.style.width = (h > 0 ? scrollY / h * 100 : 0) + '%'; };
+  addEventListener('scroll', upd, { passive: true }); upd();
+}
+</script>
+</body>
+</html>
