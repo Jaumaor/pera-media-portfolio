@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>João Henrique · Social Media</title>
+<title>Pera Media · João Henrique</title>
 <meta name="claude:search" content="Portfólio de social media com posts, carrosséis, stories e capas de reels criados com IA para diferentes marcas, além de um projeto real de identidade visual de uma marmoraria. Mostra o processo de produção com Claude, Canva, CapCut e Captions, exemplos de respostas a comentários e mensagens e um calendário semanal de conteúdo. Visual vibrante em verde-pera, com o feed simulado em cartões de Instagram.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,800;125,900&family=Inter:wght@400;500;600;700&family=Cinzel:wght@500;600&family=Montserrat:wght@500;600&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Serif+Display&family=Bree+Serif&family=Alegreya+Sans+SC:wght@700&display=swap" rel="stylesheet">
@@ -31,13 +31,26 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 
 <style>
 .nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:8px;font:900 20px Archivo;font-stretch:125%;text-decoration:none}
-.links{display:flex;gap:18px;margin-left:auto;overflow-x:auto;font-size:15px;font-weight:500}.links a{text-decoration:none;white-space:nowrap;padding:6px 0}.links a:hover{color:var(--pearD)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);position:relative}
+.logo{display:flex;align-items:center;gap:8px;font:900 21px Archivo;font-stretch:125%;text-decoration:none;white-space:nowrap}
+.logo b{color:var(--pearD);font-weight:900}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px;font-weight:500}.links a{text-decoration:none;white-space:nowrap;padding:6px 0}.links a:hover{color:var(--pearD)}
+.mb{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;place-items:center}
+.mb span{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;transition:transform .3s,opacity .3s;margin:4px auto}
+.nav.open .mb span:nth-child(1){transform:translateY(6px) rotate(45deg)}.nav.open .mb span:nth-child(2){opacity:0}.nav.open .mb span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:760px){
+  .mb{display:block}
+  .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;margin:0;padding:8px max(5vw,16px) 18px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px -20px #0006;
+    opacity:0;transform:translateY(-8px);pointer-events:none;transition:opacity .25s,transform .25s}
+  .nav.open .links{opacity:1;transform:none;pointer-events:auto}
+  .links a{font:800 24px Archivo;font-stretch:112%;padding:12px 0;border-bottom:1px solid var(--line)}
+  .links a:last-child{border-bottom:0}
+}
 </style>
 <nav class="nav"><div class="wrap">
-  <a class="logo" href="#topo"><svg width="22" height="26" viewBox="0 0 22 26"><path d="M11 5c-3 0-4 4-5 7-2 1-4 4-4 7 0 4 4 7 9 7s9-3 9-7c0-3-2-6-4-7-1-3-2-7-5-7z" fill="#c8dc3a"/><path d="M11 5c0-2 1-4 3-5" stroke="#5c7a1a" stroke-width="2" fill="none"/></svg>joão henrique</a>
-  <div class="links"><a href="#trabalhos">Trabalhos</a><a href="#processo">Processo</a><a href="#comunidade">Comunidade</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+  <a class="logo" href="#topo"><svg width="22" height="26" viewBox="0 0 22 26"><path d="M11 5c-3 0-4 4-5 7-2 1-4 4-4 7 0 4 4 7 9 7s9-3 9-7c0-3-2-6-4-7-1-3-2-7-5-7z" fill="#c8dc3a"/><path d="M11 5c0-2 1-4 3-5" stroke="#5c7a1a" stroke-width="2" fill="none"/></svg>pera<b>media</b></a>
+  <button class="mb" id="mb" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <div class="links" id="menu"><a href="#trabalhos">Trabalhos</a><a href="#processo">Processo</a><a href="#comunidade">Comunidade</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
 </div></nav>
 
 <style>
@@ -434,7 +447,7 @@ footer{padding:20px;text-align:center;font-size:13px;color:var(--mut)}
   <div class="row"><a class="btn" href="https://www.instagram.com/pera.media_marketing/">Instagram @pera.media_marketing</a></div>
   <small>instagram.com/pera.media_marketing</small>
 </div></section>
-<footer>João Henrique · Social media e design · Vitória da Conquista, BA</footer>
+<footer>Pera Media · João Henrique · Social media e design · Vitória da Conquista, BA</footer>
 
 <script>
 {
@@ -523,6 +536,13 @@ footer{padding:20px;text-align:center;font-size:13px;color:var(--mut)}
   const cd = document.getElementById('cd');
   let t = 6 * 3600 + 23 * 60 + 14;
   setInterval(() => { t = t > 0 ? t - 1 : 6 * 3600 + 23 * 60 + 14; const p = n => String(n).padStart(2, '0'); cd.textContent = `${p(Math.floor(t / 3600))}:${p(Math.floor(t % 3600 / 60))}:${p(t % 60)}`; }, 1000);
+
+  // menu do celular
+  const nav = document.querySelector('.nav'), mb = document.getElementById('mb');
+  const setMenu = o => { nav.classList.toggle('open', o); mb.setAttribute('aria-expanded', o); mb.setAttribute('aria-label', o ? 'Fechar menu' : 'Abrir menu'); };
+  mb.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  for (const a of document.querySelectorAll('#menu a')) a.addEventListener('click', () => setMenu(false));
+  addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
   // barra de progresso de leitura
   const pr = document.getElementById('prog');
